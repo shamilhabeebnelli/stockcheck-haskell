@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="128" alt="stockcheck-haskell logo"></p>
+
 # StockCheck
 
 **Your system says five. The shelf says four. Find the difference.**
